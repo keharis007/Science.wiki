@@ -9,7 +9,7 @@ What’s sudden is that the Sun's floor is some thousand levels Kelvin while the
 1
 Studying the corona is vital because it passes thru interplanetary areas and is able to affecting the gap weather, which might in flip have an effect on us on Earth.
 
-The radio indicators that surpassed thru the plasma at some point of the aforementioned conjunction occasion confirmed dispersive effects. The turbulence changed into registered on the Indian Deep Space Network for [**Mangalyaan **](https://eu.eventscloud.com/emarketing/go.php?i=200276927&e=c2ltb24udGhvbWxpbnNvbkBsZWFkZXJzaW5zcG9ydC5jb20=&l=https://getmenews.co.uk/)as Isrtrac (Isro Telemetry, Tracking and Command Network). 
+The radio indicators that surpassed thru the plasma at some point of the aforementioned conjunction occasion confirmed dispersive effects. The turbulence changed into registered on the Indian Deep Space Network for [**Mangalyaan**](https://eu.eventscloud.com/emarketing/go.php?i=200276927&e=c2ltb24udGhvbWxpbnNvbkBsZWFkZXJzaW5zcG9ydC5jb20=&l=https://getmenews.co.uk/) as Isrtrac (Isro Telemetry, Tracking and Command Network). 
 Looking on the indicators, scientists observed the coronal turbulence spectrum changed into among 4 and 20 sun radii. This changed into the region in which sun wind reports acceleration.
 
 They additionally observed that the turbulence strength spectrum at a smaller distance from the Sun’s centre -- much less than 10 sun radii -- had shorter frequencies which corresponds to the sun wind acceleration vicinity. 

@@ -1,0 +1,12 @@
+The US-primarily based totally area business enterprise [**NASA**](https://www.crunchyroll.com/user/geekaneeblog45) has shared new pictures of Jupiter's moons Io and Europa that are beamed returned with the aid of using Juno spacecraft.
+The area business enterprise knowledgeable that the lovely view of Jupiter's southern hemisphere turned into captured all through Juno venture's thirty ninth near flyby of the planet on January 12, 2022.
+The fascinating pictures of moons Io (left) and Europa (proper) may be visible genuinely after zooming in at the proper part of the photo. The photo seems like extra worlds had been discovered withinside the identical frame.
+As knowledgeable with the aid of using NASA, the photo turned into taken while Juno spacecraft turned into approximately 61,000 kilometres from Jupiter's cloud tops, at a range of approximately fifty two ranges south.
+NASA stated that the breathtaking photo has been created with the aid of using citizen scientist Andrea Luck the use of uncooked records from the JunoCam instrument.
+Io is the sun gadget's maximum volcanic body, at the same time as [**Europa**](https://verkkovirkailija.purot.net/profile/geekanerblog456)'s icy floor hides a international ocean of liquid water beneath. NASA stated that Juno can have an possibility to seize an awful lot extra particular observations of Europa, the use of numerous clinical instruments, in September 2022.
+At this time, the spacecraft makes the nearest fly-with the aid of using of the enigmatic moon in decades. The venture can even make near processes to Io in past due 2023 and early 2024.
+The venture is presently predicted to lead to September 2025. The Juno venture can even make near processes to Io in past due 2023 and early 2024, in line with the NASA statement.
+[**Juno spacecraft**](http://www.astro.wisc.edu/?URL=geekanerdblog.com/), which entered Jupiter's orbit in 2016, made the final closest flyby to Jupiter's biggest Moon Ganymede on June 7.
+The flyby turned into the nearest-acknowledged on the grounds that NASA's Galileo spacecraft made its penultimate near method returned on May 20, 2000.
+Besides Juno, the destiny missions to the Jovian gadget encompass NASA's Europa Clipper slated for a release in October 2024 and predicted to reach in April 2030 and European Space Agency's JUpiter ICy moons Explorer [JUICE] venture.
+JUICE is deliberate for release in 2022 and arrival at Jupiter in 2029.
